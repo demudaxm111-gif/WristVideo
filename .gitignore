@@ -1,0 +1,9 @@
+*.xcassets/
+*.xcodeproj/
+Payload/
+out/
+build/
+*.ipa
+testgame
+scene.bgra
+.DS_Store
